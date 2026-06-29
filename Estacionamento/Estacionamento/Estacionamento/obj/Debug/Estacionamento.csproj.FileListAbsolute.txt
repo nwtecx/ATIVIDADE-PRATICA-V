@@ -1,0 +1,12 @@
+C:\Users\João\Downloads\Estacionamento (2)\Estacionamento\Estacionamento\obj\Debug\Estacionamento.csproj.AssemblyReference.cache
+C:\Users\João\Downloads\Estacionamento (2)\Estacionamento\Estacionamento\obj\Debug\Estacionamento.Properties.Resources.resources
+C:\Users\João\Downloads\Estacionamento (2)\Estacionamento\Estacionamento\obj\Debug\Estacionamento.csproj.GenerateResource.cache
+C:\Users\João\Downloads\Estacionamento (2)\Estacionamento\Estacionamento\obj\Debug\Estacionamento.csproj.CoreCompileInputs.cache
+C:\Users\João\source\repos\Estacionamento (2)\Estacionamento\Estacionamento\obj\Debug\Estacionamento.csproj.AssemblyReference.cache
+C:\Users\João\source\repos\Estacionamento (2)\Estacionamento\Estacionamento\obj\Debug\Estacionamento.Properties.Resources.resources
+C:\Users\João\source\repos\Estacionamento (2)\Estacionamento\Estacionamento\obj\Debug\Estacionamento.csproj.GenerateResource.cache
+C:\Users\João\source\repos\Estacionamento (2)\Estacionamento\Estacionamento\obj\Debug\Estacionamento.csproj.CoreCompileInputs.cache
+C:\Users\João\Documents\Arquivos Faculdade\Atividades 2026.1\Atividades Pagas\atv V laura\lucas e hugo\Estacionamento\Estacionamento\Estacionamento\obj\Debug\Estacionamento.csproj.AssemblyReference.cache
+C:\Users\João\Documents\Arquivos Faculdade\Atividades 2026.1\Atividades Pagas\atv V laura\lucas e hugo\Estacionamento\Estacionamento\Estacionamento\obj\Debug\Estacionamento.Properties.Resources.resources
+C:\Users\João\Documents\Arquivos Faculdade\Atividades 2026.1\Atividades Pagas\atv V laura\lucas e hugo\Estacionamento\Estacionamento\Estacionamento\obj\Debug\Estacionamento.csproj.GenerateResource.cache
+C:\Users\João\Documents\Arquivos Faculdade\Atividades 2026.1\Atividades Pagas\atv V laura\lucas e hugo\Estacionamento\Estacionamento\Estacionamento\obj\Debug\Estacionamento.csproj.CoreCompileInputs.cache
